@@ -1,0 +1,44 @@
+{
+  "model": "RandomForest (sklearn Pipeline)",
+  "dataset": "test",
+  "scenarios": {
+    "scenario_A_security": {
+      "threshold": 0.2,
+      "alert_rate": 0.23991621664906185,
+      "alerts": 133326,
+      "pr_auc": 0.3525824818102038,
+      "precision": 0.015345844021421178,
+      "recall": 0.9538461538461539,
+      "f1": 0.0302057266868924,
+      "confusion_matrix": [
+        [
+          422294,
+          131280
+        ],
+        [
+          99,
+          2046
+        ]
+      ]
+    },
+    "scenario_B_customer": {
+      "threshold": 0.5,
+      "alert_rate": 0.01570218041852087,
+      "alerts": 8726,
+      "pr_auc": 0.3525824818102038,
+      "precision": 0.18863167545267018,
+      "recall": 0.7673659673659674,
+      "f1": 0.30282402722840585,
+      "confusion_matrix": [
+        [
+          546494,
+          7080
+        ],
+        [
+          499,
+          1646
+        ]
+      ]
+    }
+  }
+}
